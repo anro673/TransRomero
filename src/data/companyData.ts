@@ -16,9 +16,9 @@ export const COMPANY_INFO = {
   hubTarragona: 'Polígono Industrial Riu Clar, Parcela 28 · 43006 Tarragona',
   phoneBarcelona: '+34 935 18 42 70',
   phoneTarragona: '+34 977 29 64 10',
-  email: 'info@transromero.cat',
+  email: 'transromero@transromero.cat',
   emails: {
-    general: 'info@transromero.cat',
+    general: 'transromero@transromero.cat',
     operations: 'operacions@transromero.cat',
     commercial: 'comercial@transromero.cat',
   },
